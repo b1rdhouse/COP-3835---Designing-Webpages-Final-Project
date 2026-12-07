@@ -238,6 +238,50 @@ main.game section table {
     flex-basis: 100%;
   }
 }
+main.contactMe section {
+  & div {
+    display: flex;
+    flex-wrap: wrap;
+
+    & label {
+      font-weight: bold;
+      font-size: 1.2em;
+      flex: 0 0 100%;
+      margin: 0;
+      padding: 0;
+    }
+    & input, select, textarea {
+      flex: 0 0 100%;
+      padding: .2em .1em;
+      margin: .5em 0 1em;
+      font-family: inherit;
+      font-size: 1.25em;
+      border-radius: 4px;
+      
+      &:invalid {
+        border: 2px solid red;
+      }
+    }
+    & button {
+      padding: .5em;
+      margin: .5em auto 1.5em;
+      font-family: inherit;
+      font-size: 1.25em;
+      border-radius: 8px;
+
+      &.reset {
+        background-color: rgba(255, 0, 0, 0.295);
+      }
+      &.submit {
+        background-color: rgba(21, 255, 0, 0.295);
+
+      }
+    }
+  }
+}
+form {
+  padding-top: 1em;
+}
 
 .comment {
   font-style: italic;
